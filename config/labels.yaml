@@ -26,10 +26,23 @@ classes:
     description: Anything not covered above, or requests spanning multiple teams.
 
 # Below this confidence, delegate to a human triager instead of guessing.
+#
+# 0.30 is an operating point chosen from a threshold sweep on the held-out set,
+# not a round number. Measured trade-off (7 classes, so chance is 0.143):
+#
+#   threshold   escalated   accuracy on auto-routed   end-to-end accuracy
+#      0.25         4%               0.778                  0.750
+#      0.30        16%               0.787                  0.661
+#      0.40        55%               0.920                  0.411
+#
+# Raising it buys precision on what gets auto-routed but escalates so much that
+# the router stops being useful. 0.30 catches genuinely ambiguous tickets while
+# still routing the large majority automatically. Retune with
+# `python -m llm_distillation_router.cli sweep-threshold` after changing data.
 abstain:
   key: needs_human
   label: Needs Human Review
-  confidence_threshold: 0.45
+  confidence_threshold: 0.30
 
 # Raw dataset category/label -> routing class key. Extend this when swapping
 # in a different source ticketing dataset (most ITSM/helpdesk datasets ship

@@ -8,91 +8,241 @@
 {"id": "t0008", "text": "Please reset my Wi-Fi credentials, the guest network keeps kicking me off", "category": "it_support"}
 {"id": "t0009", "text": "I need admin rights on my machine to install a dependency for a project", "category": "it_support"}
 {"id": "t0010", "text": "My laptop screen cracked, I need a replacement device shipped to me", "category": "it_support"}
-{"id": "t0011", "text": "Could IT provision a new phone number extension for the sales desk?", "category": "it_support"}
+{"id": "t0011", "text": "Could IT provision a new phone extension for the sales desk?", "category": "it_support"}
 {"id": "t0012", "text": "The company VPN certificate expired and nobody on my team can connect", "category": "it_support"}
 {"id": "t0013", "text": "I keep getting a blue screen error every time I open the CRM app", "category": "it_support"}
 {"id": "t0014", "text": "My account got flagged for too many failed logins, please unlock it", "category": "it_support"}
 {"id": "t0015", "text": "Need a new external monitor for my home office setup", "category": "it_support"}
-{"id": "t0016", "text": "The checkout page throws a 500 error whenever a customer applies a coupon code", "category": "engineering"}
-{"id": "t0017", "text": "Production has been down for 20 minutes, the API is returning nothing but timeouts", "category": "engineering"}
-{"id": "t0018", "text": "Can we add pagination to the search results, right now it loads all 10,000 rows at once", "category": "engineering"}
-{"id": "t0019", "text": "The mobile app crashes on launch for anyone running the latest OS update", "category": "engineering"}
-{"id": "t0020", "text": "We need a webhook that fires when an order status changes to shipped", "category": "engineering"}
-{"id": "t0021", "text": "Database replication lag just spiked and read queries are stale", "category": "engineering"}
-{"id": "t0022", "text": "Feature request: let users export their report as a CSV instead of only PDF", "category": "engineering"}
-{"id": "t0023", "text": "The nightly ETL job silently failed and the dashboard numbers look wrong", "category": "engineering"}
-{"id": "t0024", "text": "Users are reporting that uploaded images get rotated 90 degrees for no reason", "category": "engineering"}
-{"id": "t0025", "text": "Can we bump the rate limit on the public API, partners keep hitting 429s", "category": "engineering"}
-{"id": "t0026", "text": "The search index hasn't updated in two days, new listings aren't showing up", "category": "engineering"}
-{"id": "t0027", "text": "Memory usage on the worker service keeps climbing until it OOMs every night", "category": "engineering"}
-{"id": "t0028", "text": "Can someone add dark mode support to the settings page?", "category": "engineering"}
-{"id": "t0029", "text": "The staging environment is pointing at the wrong database again", "category": "engineering"}
-{"id": "t0030", "text": "Login with Google is broken since the last deploy, users get stuck on a blank screen", "category": "engineering"}
-{"id": "t0031", "text": "I need to submit a purchase order for 15 new office chairs", "category": "finance"}
-{"id": "t0032", "text": "Last month's invoice from our cloud vendor doesn't match what we were quoted", "category": "finance"}
-{"id": "t0033", "text": "Can you approve my expense report for the client dinner from last week?", "category": "finance"}
-{"id": "t0034", "text": "We need budget sign-off before we can renew the design software licenses", "category": "finance"}
-{"id": "t0035", "text": "The vendor is asking why their invoice hasn't been paid yet", "category": "finance"}
-{"id": "t0036", "text": "I'd like to request reimbursement for my travel expenses from the conference", "category": "finance"}
-{"id": "t0037", "text": "Can we get a quote approved for the new laptops before the quarter ends?", "category": "finance"}
-{"id": "t0038", "text": "There's a duplicate charge on our corporate card statement this month", "category": "finance"}
-{"id": "t0039", "text": "Please process the purchase order for the new server hardware", "category": "finance"}
-{"id": "t0040", "text": "My mileage reimbursement from three weeks ago still hasn't shown up", "category": "finance"}
-{"id": "t0041", "text": "Finance needs to review this contract before we sign with the new vendor", "category": "finance"}
-{"id": "t0042", "text": "Can you update the billing address on our subscription invoices?", "category": "finance"}
-{"id": "t0043", "text": "We're over budget on the marketing line item, need approval to continue spending", "category": "finance"}
-{"id": "t0044", "text": "Requesting a cost breakdown for the offsite event before we finalize it", "category": "finance"}
-{"id": "t0045", "text": "The petty cash reimbursement form is missing a manager signature", "category": "finance"}
-{"id": "t0046", "text": "When does my health insurance enrollment window close this year?", "category": "hr"}
-{"id": "t0047", "text": "I'd like to update my direct deposit information for payroll", "category": "hr"}
-{"id": "t0048", "text": "Can someone walk me through the onboarding checklist for my first week?", "category": "hr"}
-{"id": "t0049", "text": "My paycheck this period is missing overtime hours I worked", "category": "hr"}
-{"id": "t0050", "text": "I need to request parental leave starting next month", "category": "hr"}
-{"id": "t0051", "text": "How many vacation days do I have left this year?", "category": "hr"}
-{"id": "t0052", "text": "I want to file a complaint about a coworker's conduct in a meeting", "category": "hr"}
-{"id": "t0053", "text": "Can HR clarify the new remote work policy for part-time employees?", "category": "hr"}
-{"id": "t0054", "text": "I need my employment verification letter for a mortgage application", "category": "hr"}
-{"id": "t0055", "text": "My new hire hasn't received their offer letter benefits packet yet", "category": "hr"}
-{"id": "t0056", "text": "Requesting a title change to reflect my new responsibilities on the team", "category": "hr"}
-{"id": "t0057", "text": "I'd like to schedule my annual performance review", "category": "hr"}
-{"id": "t0058", "text": "My 401k contribution election didn't update for this pay period", "category": "hr"}
-{"id": "t0059", "text": "Can you explain how the tuition reimbursement program works?", "category": "hr"}
-{"id": "t0060", "text": "I need to update my emergency contact information on file", "category": "hr"}
-{"id": "t0061", "text": "The air conditioning on the fourth floor has been broken for two days", "category": "facilities"}
-{"id": "t0062", "text": "Can we get more standing desks ordered for the engineering pod?", "category": "facilities"}
-{"id": "t0063", "text": "My badge won't scan at the parking garage entrance anymore", "category": "facilities"}
-{"id": "t0064", "text": "There's a water leak near the kitchen on the second floor", "category": "facilities"}
-{"id": "t0065", "text": "We're out of coffee and paper towels in the break room again", "category": "facilities"}
-{"id": "t0066", "text": "Can someone fix the flickering lights in conference room B?", "category": "facilities"}
-{"id": "t0067", "text": "I need a visitor badge issued for a client coming in tomorrow", "category": "facilities"}
-{"id": "t0068", "text": "The elevator has been stuck on the ground floor all morning", "category": "facilities"}
-{"id": "t0069", "text": "Requesting a reserved parking spot near the building entrance", "category": "facilities"}
-{"id": "t0070", "text": "Can facilities book the large meeting room for an all-hands next week?", "category": "facilities"}
-{"id": "t0071", "text": "The office thermostat is stuck on 65 degrees and everyone is freezing", "category": "facilities"}
-{"id": "t0072", "text": "We need more chairs delivered to the new hire desks on the fifth floor", "category": "facilities"}
-{"id": "t0073", "text": "My desk phone stopped working and needs to be swapped out", "category": "facilities"}
-{"id": "t0074", "text": "There's mold forming near the window in the west wing offices", "category": "facilities"}
-{"id": "t0075", "text": "Can we get the bike rack repaired outside the main entrance?", "category": "facilities"}
-{"id": "t0076", "text": "I noticed someone tailgating through the badge door without scanning in", "category": "security"}
-{"id": "t0077", "text": "We received a phishing email pretending to be from the CEO asking for gift cards", "category": "security"}
-{"id": "t0078", "text": "A former employee's account is still active and can log into internal systems", "category": "security"}
-{"id": "t0079", "text": "I think my laptop may have malware, it's been running very slow and popping up ads", "category": "security"}
-{"id": "t0080", "text": "We need to review who has access to the customer database before the audit", "category": "security"}
-{"id": "t0081", "text": "Someone left a sensitive customer spreadsheet in a public shared folder", "category": "security"}
-{"id": "t0082", "text": "Can compliance confirm we're still meeting SOC 2 requirements this quarter?", "category": "security"}
-{"id": "t0083", "text": "I got a suspicious login alert for my account from a country I've never visited", "category": "security"}
-{"id": "t0084", "text": "We need a security review of the new vendor before we share any data with them", "category": "security"}
-{"id": "t0085", "text": "A contractor's badge access wasn't revoked after their contract ended last month", "category": "security"}
-{"id": "t0086", "text": "Our incident response plan needs to be updated after the last tabletop exercise", "category": "security"}
-{"id": "t0087", "text": "I clicked a link in an email and now I'm worried I got phished", "category": "security"}
-{"id": "t0088", "text": "Just wanted to say the new office layout looks great, nice work", "category": "general"}
-{"id": "t0089", "text": "Not sure who handles this, but our team logo on the intranet is outdated", "category": "general"}
-{"id": "t0090", "text": "Following up on a request I made a few weeks ago, haven't heard back", "category": "general"}
-{"id": "t0091", "text": "Can someone point me to the right person for a question about company swag?", "category": "general"}
-{"id": "t0092", "text": "I have some feedback about how the last town hall meeting was run", "category": "general"}
-{"id": "t0093", "text": "This ticket covers a bit of everything, not sure it fits one category", "category": "general"}
-{"id": "t0094", "text": "Wanted to suggest an idea for the next company offsite location", "category": "general"}
-{"id": "t0095", "text": "General question about how ticket routing works around here", "category": "general"}
-{"id": "t0096", "text": "Reaching out about something unrelated to IT, finance, or HR specifically", "category": "general"}
-{"id": "t0097", "text": "Just checking in on the status of a request I submitted a while back", "category": "general"}
-{"id": "t0098", "text": "Curious who to talk to about cross-team collaboration ideas", "category": "general"}
+{"id": "t0016", "text": "Requesting a license seat for the analytics tool for a new team member", "category": "it_support"}
+{"id": "t0017", "text": "My keyboard stopped responding after the latest system update", "category": "it_support"}
+{"id": "t0018", "text": "Can you add me to the engineering distribution list in the mail system?", "category": "it_support"}
+{"id": "t0019", "text": "The laptop I was issued is running out of disk space constantly", "category": "it_support"}
+{"id": "t0020", "text": "I need a docking station so I can use two monitors at my desk", "category": "it_support"}
+{"id": "t0021", "text": "Single sign-on is not working for the project management tool", "category": "it_support"}
+{"id": "t0022", "text": "Please migrate my files to my replacement laptop before Friday", "category": "it_support"}
+{"id": "t0023", "text": "My mailbox is full and I can't send or receive messages anymore", "category": "it_support"}
+{"id": "t0024", "text": "Requesting a software license renewal for the statistics package", "category": "it_support"}
+{"id": "t0025", "text": "Bluetooth headset won't pair with my work machine no matter what I try", "category": "it_support"}
+{"id": "t0026", "text": "Can I get read access to the finance folder on the shared network drive?", "category": "it_support"}
+{"id": "t0027", "text": "My laptop battery drains within an hour, I think it needs replacing", "category": "it_support"}
+{"id": "t0028", "text": "Please help me configure my email on my new work phone", "category": "it_support"}
+{"id": "t0029", "text": "Getting a certificate warning every time I visit the internal wiki", "category": "it_support"}
+{"id": "t0030", "text": "I need a webcam issued for remote client calls", "category": "it_support"}
+{"id": "t0031", "text": "Requesting access to the staging server for the new contractor", "category": "it_support"}
+{"id": "t0032", "text": "My workstation fails to boot and shows a disk error message", "category": "it_support"}
+{"id": "t0033", "text": "Can you increase my storage quota on the cloud drive?", "category": "it_support"}
+{"id": "t0034", "text": "The remote desktop client disconnects every few minutes", "category": "it_support"}
+{"id": "t0035", "text": "Need help setting up a shared mailbox for the support alias", "category": "it_support"}
+{"id": "t0036", "text": "My screen sharing does not work in the video conferencing app", "category": "it_support"}
+{"id": "t0037", "text": "Requesting a hardware upgrade, my machine can't handle the build times", "category": "it_support"}
+{"id": "t0038", "text": "Please deactivate the laptop of an employee who is leaving next week", "category": "it_support"}
+{"id": "t0039", "text": "I can't access the internal wiki, it says permission denied", "category": "it_support"}
+{"id": "t0040", "text": "Need a USB-C adapter for the conference room display", "category": "it_support"}
+{"id": "t0041", "text": "My user profile keeps resetting every time I sign in", "category": "it_support"}
+{"id": "t0042", "text": "Requesting installation of the database client tool on my laptop", "category": "it_support"}
+{"id": "t0043", "text": "Password expired while I was on leave, now I'm completely locked out", "category": "it_support"}
+{"id": "t0044", "text": "Can IT set up a loaner laptop for a visiting consultant?", "category": "it_support"}
+{"id": "t0045", "text": "The company chat app crashes on startup on my desktop", "category": "it_support"}
+{"id": "t0046", "text": "The checkout page throws a 500 error whenever a customer applies a coupon code", "category": "engineering"}
+{"id": "t0047", "text": "Production has been down for 20 minutes, the API is returning nothing but timeouts", "category": "engineering"}
+{"id": "t0048", "text": "Can we add pagination to the search results, right now it loads all 10,000 rows at once", "category": "engineering"}
+{"id": "t0049", "text": "The mobile app crashes on launch for anyone running the latest OS update", "category": "engineering"}
+{"id": "t0050", "text": "We need a webhook that fires when an order status changes to shipped", "category": "engineering"}
+{"id": "t0051", "text": "Database replication lag just spiked and read queries are returning stale data", "category": "engineering"}
+{"id": "t0052", "text": "Feature request: let users export their report as a CSV instead of only PDF", "category": "engineering"}
+{"id": "t0053", "text": "The nightly ETL job silently failed and the dashboard numbers look wrong", "category": "engineering"}
+{"id": "t0054", "text": "Users are reporting that uploaded images get rotated 90 degrees for no reason", "category": "engineering"}
+{"id": "t0055", "text": "Can we bump the rate limit on the public API, partners keep hitting 429s", "category": "engineering"}
+{"id": "t0056", "text": "The search index hasn't updated in two days, new listings aren't showing up", "category": "engineering"}
+{"id": "t0057", "text": "Memory usage on the worker service keeps climbing until it crashes every night", "category": "engineering"}
+{"id": "t0058", "text": "Can someone add dark mode support to the settings page?", "category": "engineering"}
+{"id": "t0059", "text": "The staging environment is pointing at the wrong database again", "category": "engineering"}
+{"id": "t0060", "text": "Login with Google is broken since the last deploy, users get stuck on a blank screen", "category": "engineering"}
+{"id": "t0061", "text": "We are seeing intermittent 502 responses from the load balancer under peak traffic", "category": "engineering"}
+{"id": "t0062", "text": "The retry logic in the payment service is double charging in rare race conditions", "category": "engineering"}
+{"id": "t0063", "text": "Requesting a new microservice endpoint to expose customer usage metrics", "category": "engineering"}
+{"id": "t0064", "text": "Unit tests pass locally but the CI pipeline fails on the integration suite", "category": "engineering"}
+{"id": "t0065", "text": "The deploy rolled back automatically and we don't know why, need someone to investigate", "category": "engineering"}
+{"id": "t0066", "text": "Timestamps are rendering in the wrong timezone for users outside the US", "category": "engineering"}
+{"id": "t0067", "text": "Can we add server side validation, the client side check is being bypassed", "category": "engineering"}
+{"id": "t0068", "text": "The caching layer is serving stale content after a record is updated", "category": "engineering"}
+{"id": "t0069", "text": "Pagination breaks when a result set has exactly one page of items", "category": "engineering"}
+{"id": "t0070", "text": "Requesting a schema migration to add an index on the orders table", "category": "engineering"}
+{"id": "t0071", "text": "The background queue is backed up with thousands of unprocessed jobs", "category": "engineering"}
+{"id": "t0072", "text": "Feature request: support bulk upload of records via a spreadsheet", "category": "engineering"}
+{"id": "t0073", "text": "The API documentation is out of sync with the actual response payloads", "category": "engineering"}
+{"id": "t0074", "text": "We need better error logging, stack traces are being swallowed silently", "category": "engineering"}
+{"id": "t0075", "text": "The signup form accepts invalid email addresses without complaining", "category": "engineering"}
+{"id": "t0076", "text": "Latency on the reporting endpoint went from 200ms to 8 seconds overnight", "category": "engineering"}
+{"id": "t0077", "text": "Can we implement soft deletes instead of removing rows permanently?", "category": "engineering"}
+{"id": "t0078", "text": "The websocket connection drops whenever the client goes idle for a minute", "category": "engineering"}
+{"id": "t0079", "text": "Sorting by date puts null values at the top instead of the bottom", "category": "engineering"}
+{"id": "t0080", "text": "Requesting a feature flag so we can roll out the redesign gradually", "category": "engineering"}
+{"id": "t0081", "text": "The cron job that sends weekly digests fired twice this week", "category": "engineering"}
+{"id": "t0082", "text": "Our third party integration started returning malformed JSON responses", "category": "engineering"}
+{"id": "t0083", "text": "Need someone to investigate a data inconsistency between two services", "category": "engineering"}
+{"id": "t0084", "text": "The mobile build fails to compile after the dependency upgrade", "category": "engineering"}
+{"id": "t0085", "text": "Can we expose a health check endpoint for the monitoring system?", "category": "engineering"}
+{"id": "t0086", "text": "File uploads over 10MB fail without any error shown to the user", "category": "engineering"}
+{"id": "t0087", "text": "The autocomplete suggestions are ranked poorly and feel random", "category": "engineering"}
+{"id": "t0088", "text": "Requesting refactor of the notification service, it has become unmaintainable", "category": "engineering"}
+{"id": "t0089", "text": "Duplicate records are being created when a user double clicks submit", "category": "engineering"}
+{"id": "t0090", "text": "I need to submit a purchase order for 15 new office chairs", "category": "finance"}
+{"id": "t0091", "text": "Last month's invoice from our cloud vendor doesn't match what we were quoted", "category": "finance"}
+{"id": "t0092", "text": "Can you approve my expense report for the client dinner from last week?", "category": "finance"}
+{"id": "t0093", "text": "We need budget sign-off before we can renew the design software licenses", "category": "finance"}
+{"id": "t0094", "text": "The vendor is asking why their invoice hasn't been paid yet", "category": "finance"}
+{"id": "t0095", "text": "I'd like to request reimbursement for my travel expenses from the conference", "category": "finance"}
+{"id": "t0096", "text": "Can we get a quote approved for the new laptops before the quarter ends?", "category": "finance"}
+{"id": "t0097", "text": "There's a duplicate charge on our corporate card statement this month", "category": "finance"}
+{"id": "t0098", "text": "Please process the purchase order for the new server hardware", "category": "finance"}
+{"id": "t0099", "text": "My mileage reimbursement from three weeks ago still hasn't shown up", "category": "finance"}
+{"id": "t0100", "text": "Finance needs to review this contract before we sign with the new vendor", "category": "finance"}
+{"id": "t0101", "text": "Can you update the billing address on our subscription invoices?", "category": "finance"}
+{"id": "t0102", "text": "We're over budget on the marketing line item, need approval to continue spending", "category": "finance"}
+{"id": "t0103", "text": "Requesting a cost breakdown for the offsite event before we finalize it", "category": "finance"}
+{"id": "t0104", "text": "The petty cash reimbursement form is missing a manager signature", "category": "finance"}
+{"id": "t0105", "text": "Need a new supplier added to the accounts payable system", "category": "finance"}
+{"id": "t0106", "text": "Can someone explain the discrepancy in this quarter's departmental spend?", "category": "finance"}
+{"id": "t0107", "text": "Requesting approval for a recurring subscription to the research database", "category": "finance"}
+{"id": "t0108", "text": "The credit note from the vendor was never applied to our account", "category": "finance"}
+{"id": "t0109", "text": "I need a copy of the paid invoice for my expense records", "category": "finance"}
+{"id": "t0110", "text": "Please issue a payment to the contractor for last month's work", "category": "finance"}
+{"id": "t0111", "text": "Our purchase requisition has been stuck awaiting approval for two weeks", "category": "finance"}
+{"id": "t0112", "text": "Can we negotiate the renewal price with this vendor before signing?", "category": "finance"}
+{"id": "t0113", "text": "The tax amount on this invoice appears to be calculated incorrectly", "category": "finance"}
+{"id": "t0114", "text": "Requesting a forecast of remaining budget for the rest of the fiscal year", "category": "finance"}
+{"id": "t0115", "text": "I submitted receipts for the team lunch but they were rejected", "category": "finance"}
+{"id": "t0116", "text": "We need a cost center code assigned to the new project", "category": "finance"}
+{"id": "t0117", "text": "Can finance confirm whether this expense is capital or operating?", "category": "finance"}
+{"id": "t0118", "text": "The corporate card was declined during a business trip, please advise", "category": "finance"}
+{"id": "t0119", "text": "Requesting an increase to the departmental spending limit", "category": "finance"}
+{"id": "t0120", "text": "Need help completing the vendor onboarding paperwork for procurement", "category": "finance"}
+{"id": "t0121", "text": "The monthly financial close report is missing data from one region", "category": "finance"}
+{"id": "t0122", "text": "Can you void the duplicate purchase order I accidentally submitted?", "category": "finance"}
+{"id": "t0123", "text": "Requesting reimbursement for a home office equipment purchase", "category": "finance"}
+{"id": "t0124", "text": "Our software vendor raised prices mid contract, can procurement review?", "category": "finance"}
+{"id": "t0125", "text": "When does my health insurance enrollment window close this year?", "category": "hr"}
+{"id": "t0126", "text": "I'd like to update my direct deposit information for payroll", "category": "hr"}
+{"id": "t0127", "text": "Can someone walk me through the onboarding checklist for my first week?", "category": "hr"}
+{"id": "t0128", "text": "My paycheck this period is missing overtime hours I worked", "category": "hr"}
+{"id": "t0129", "text": "I need to request parental leave starting next month", "category": "hr"}
+{"id": "t0130", "text": "How many vacation days do I have left this year?", "category": "hr"}
+{"id": "t0131", "text": "I want to file a complaint about a coworker's conduct in a meeting", "category": "hr"}
+{"id": "t0132", "text": "Can HR clarify the new remote work policy for part-time employees?", "category": "hr"}
+{"id": "t0133", "text": "I need my employment verification letter for a mortgage application", "category": "hr"}
+{"id": "t0134", "text": "My new hire hasn't received their offer letter benefits packet yet", "category": "hr"}
+{"id": "t0135", "text": "Requesting a title change to reflect my new responsibilities on the team", "category": "hr"}
+{"id": "t0136", "text": "I'd like to schedule my annual performance review", "category": "hr"}
+{"id": "t0137", "text": "My retirement plan contribution election didn't update for this pay period", "category": "hr"}
+{"id": "t0138", "text": "Can you explain how the tuition reimbursement program works?", "category": "hr"}
+{"id": "t0139", "text": "I need to update my emergency contact information on file", "category": "hr"}
+{"id": "t0140", "text": "What is the process for requesting an internal transfer to another team?", "category": "hr"}
+{"id": "t0141", "text": "I am returning from medical leave and need to confirm my start date", "category": "hr"}
+{"id": "t0142", "text": "Can you send me a copy of the employee handbook?", "category": "hr"}
+{"id": "t0143", "text": "My dependent was not added to my medical coverage as requested", "category": "hr"}
+{"id": "t0144", "text": "Requesting information about the referral bonus program", "category": "hr"}
+{"id": "t0145", "text": "I need to report a workplace injury that happened yesterday", "category": "hr"}
+{"id": "t0146", "text": "How do I nominate a colleague for the quarterly recognition award?", "category": "hr"}
+{"id": "t0147", "text": "My legal name changed and I need my records updated", "category": "hr"}
+{"id": "t0148", "text": "Can HR confirm my eligibility for the sabbatical program?", "category": "hr"}
+{"id": "t0149", "text": "I have questions about my final paycheck and unused leave payout", "category": "hr"}
+{"id": "t0150", "text": "Requesting an accommodation for a medical condition at my workstation", "category": "hr"}
+{"id": "t0151", "text": "The new hire orientation session conflicts with a mandatory training", "category": "hr"}
+{"id": "t0152", "text": "Can you clarify the policy on carrying over unused vacation days?", "category": "hr"}
+{"id": "t0153", "text": "I want to enroll in the optional life insurance benefit", "category": "hr"}
+{"id": "t0154", "text": "My manager and I disagree about my performance rating, how do I appeal?", "category": "hr"}
+{"id": "t0155", "text": "Requesting a leave of absence for family reasons next quarter", "category": "hr"}
+{"id": "t0156", "text": "Payroll deducted the wrong amount for benefits this month", "category": "hr"}
+{"id": "t0157", "text": "What training is required for new people managers?", "category": "hr"}
+{"id": "t0158", "text": "I need to update my tax withholding elections", "category": "hr"}
+{"id": "t0159", "text": "Can someone explain how the annual bonus is calculated?", "category": "hr"}
+{"id": "t0160", "text": "The air conditioning on the fourth floor has been broken for two days", "category": "facilities"}
+{"id": "t0161", "text": "Can we get more standing desks ordered for the engineering pod?", "category": "facilities"}
+{"id": "t0162", "text": "My badge won't scan at the parking garage entrance anymore", "category": "facilities"}
+{"id": "t0163", "text": "There's a water leak near the kitchen on the second floor", "category": "facilities"}
+{"id": "t0164", "text": "We're out of coffee and paper towels in the break room again", "category": "facilities"}
+{"id": "t0165", "text": "Can someone fix the flickering lights in conference room B?", "category": "facilities"}
+{"id": "t0166", "text": "I need a visitor badge issued for a client coming in tomorrow", "category": "facilities"}
+{"id": "t0167", "text": "The elevator has been stuck on the ground floor all morning", "category": "facilities"}
+{"id": "t0168", "text": "Requesting a reserved parking spot near the building entrance", "category": "facilities"}
+{"id": "t0169", "text": "Can facilities book the large meeting room for an all-hands next week?", "category": "facilities"}
+{"id": "t0170", "text": "The office thermostat is stuck on 65 degrees and everyone is freezing", "category": "facilities"}
+{"id": "t0171", "text": "We need more chairs delivered to the new hire desks on the fifth floor", "category": "facilities"}
+{"id": "t0172", "text": "My desk phone stopped working and needs to be swapped out", "category": "facilities"}
+{"id": "t0173", "text": "There's mold forming near the window in the west wing offices", "category": "facilities"}
+{"id": "t0174", "text": "Can we get the bike rack repaired outside the main entrance?", "category": "facilities"}
+{"id": "t0175", "text": "The cleaning crew missed the meeting rooms again this week", "category": "facilities"}
+{"id": "t0176", "text": "Requesting a desk move to the quieter side of the floor", "category": "facilities"}
+{"id": "t0177", "text": "The vending machine on floor two has been empty for days", "category": "facilities"}
+{"id": "t0178", "text": "We need whiteboards installed in the new collaboration space", "category": "facilities"}
+{"id": "t0179", "text": "The men's restroom on the third floor has a clogged sink", "category": "facilities"}
+{"id": "t0180", "text": "Can someone unlock the storage closet, we need supplies from it", "category": "facilities"}
+{"id": "t0181", "text": "Requesting additional recycling bins for the break area", "category": "facilities"}
+{"id": "t0182", "text": "The automatic door at the side entrance isn't opening properly", "category": "facilities"}
+{"id": "t0183", "text": "We need catering setup for a client meeting on Thursday", "category": "facilities"}
+{"id": "t0184", "text": "There is a burnt out light above my desk that needs replacing", "category": "facilities"}
+{"id": "t0185", "text": "Can we rearrange the furniture in the training room before Monday?", "category": "facilities"}
+{"id": "t0186", "text": "The office is too noisy, can we look into acoustic panels?", "category": "facilities"}
+{"id": "t0187", "text": "Requesting a locker assignment for the new team members", "category": "facilities"}
+{"id": "t0188", "text": "The carpet in the hallway is torn and is a tripping hazard", "category": "facilities"}
+{"id": "t0189", "text": "Please arrange for the old furniture to be removed from storage", "category": "facilities"}
+{"id": "t0190", "text": "The heating in the north wing has not been working all week", "category": "facilities"}
+{"id": "t0191", "text": "Can we get a mail slot set up for the new department?", "category": "facilities"}
+{"id": "t0192", "text": "The kitchen dishwasher is leaking onto the floor", "category": "facilities"}
+{"id": "t0193", "text": "Requesting signage for the new conference rooms on floor four", "category": "facilities"}
+{"id": "t0194", "text": "I noticed someone tailgating through the badge door without scanning in", "category": "security"}
+{"id": "t0195", "text": "We received a phishing email pretending to be from the CEO asking for gift cards", "category": "security"}
+{"id": "t0196", "text": "A former employee's account is still active and can log into internal systems", "category": "security"}
+{"id": "t0197", "text": "I think my laptop may have malware, it's been running slow and popping up ads", "category": "security"}
+{"id": "t0198", "text": "We need to review who has access to the customer database before the audit", "category": "security"}
+{"id": "t0199", "text": "Someone left a sensitive customer spreadsheet in a public shared folder", "category": "security"}
+{"id": "t0200", "text": "Can compliance confirm we're still meeting our certification requirements this quarter?", "category": "security"}
+{"id": "t0201", "text": "I got a suspicious login alert for my account from a country I've never visited", "category": "security"}
+{"id": "t0202", "text": "We need a security review of the new vendor before we share any data with them", "category": "security"}
+{"id": "t0203", "text": "A contractor's badge access wasn't revoked after their contract ended last month", "category": "security"}
+{"id": "t0204", "text": "Our incident response plan needs updating after the last tabletop exercise", "category": "security"}
+{"id": "t0205", "text": "I clicked a link in an email and now I'm worried I got phished", "category": "security"}
+{"id": "t0206", "text": "Reporting a lost company laptop that may contain confidential files", "category": "security"}
+{"id": "t0207", "text": "We found credentials committed to a public code repository", "category": "security"}
+{"id": "t0208", "text": "Requesting a penetration test before the product launch", "category": "security"}
+{"id": "t0209", "text": "An employee is sharing their login with a colleague, is that allowed?", "category": "security"}
+{"id": "t0210", "text": "We need to document our data retention policy for the upcoming audit", "category": "security"}
+{"id": "t0211", "text": "Someone is asking staff for passwords over the phone claiming to be support", "category": "security"}
+{"id": "t0212", "text": "Requesting encryption to be enabled on all company issued devices", "category": "security"}
+{"id": "t0213", "text": "A customer is asking how we handle their personal data under privacy regulations", "category": "security"}
+{"id": "t0214", "text": "Unusual outbound network traffic was detected from a workstation overnight", "category": "security"}
+{"id": "t0215", "text": "We need to revoke API keys that were exposed in a screenshot", "category": "security"}
+{"id": "t0216", "text": "Requesting mandatory security awareness training for the whole company", "category": "security"}
+{"id": "t0217", "text": "An unattended visitor was seen walking around the secure server area", "category": "security"}
+{"id": "t0218", "text": "Our third party vendor reported a breach that may affect our data", "category": "security"}
+{"id": "t0219", "text": "Requesting a review of permissions after the recent team reorganization", "category": "security"}
+{"id": "t0220", "text": "The privacy notice on our website is out of date and needs legal review", "category": "security"}
+{"id": "t0221", "text": "Someone attempted multiple failed logins to an admin account overnight", "category": "security"}
+{"id": "t0222", "text": "We need to confirm our backups are encrypted and tested for compliance", "category": "security"}
+{"id": "t0223", "text": "Just wanted to say the new office layout looks great, nice work", "category": "general"}
+{"id": "t0224", "text": "Not sure who handles this, but our team logo on the intranet is outdated", "category": "general"}
+{"id": "t0225", "text": "Following up on a request I made a few weeks ago, haven't heard back", "category": "general"}
+{"id": "t0226", "text": "Can someone point me to the right person for a question about company swag?", "category": "general"}
+{"id": "t0227", "text": "I have some feedback about how the last town hall meeting was run", "category": "general"}
+{"id": "t0228", "text": "This ticket covers a bit of everything, not sure it fits one category", "category": "general"}
+{"id": "t0229", "text": "Wanted to suggest an idea for the next company offsite location", "category": "general"}
+{"id": "t0230", "text": "General question about how ticket routing works around here", "category": "general"}
+{"id": "t0231", "text": "Reaching out about something that doesn't fit the usual departments", "category": "general"}
+{"id": "t0232", "text": "Just checking in on the status of a request I submitted a while back", "category": "general"}
+{"id": "t0233", "text": "Curious who to talk to about cross-team collaboration ideas", "category": "general"}
+{"id": "t0234", "text": "Sharing a suggestion for improving our internal communication", "category": "general"}
+{"id": "t0235", "text": "Who should I contact about updating the company directory listing?", "category": "general"}
+{"id": "t0236", "text": "I have a question that spans multiple departments, where do I start?", "category": "general"}
+{"id": "t0237", "text": "Passing along positive feedback from a client about our team", "category": "general"}
+{"id": "t0238", "text": "Requesting clarification on who owns the internal newsletter", "category": "general"}
+{"id": "t0239", "text": "Miscellaneous request, please route to whoever is appropriate", "category": "general"}
+{"id": "t0240", "text": "Would like to propose a new initiative but unsure who approves it", "category": "general"}
+{"id": "t0241", "text": "Just a general note about something I noticed around the workplace", "category": "general"}
+{"id": "t0242", "text": "Looking for guidance on an issue that isn't covered by existing policies", "category": "general"}
+{"id": "t0243", "text": "Can someone help me understand which team handles this kind of request?", "category": "general"}
+{"id": "t0244", "text": "Submitting an idea for consideration, not urgent at all", "category": "general"}
+{"id": "t0245", "text": "Following up again since my earlier message went unanswered", "category": "general"}
+{"id": "t0246", "text": "General inquiry about upcoming company wide announcements", "category": "general"}
+{"id": "t0247", "text": "Not a complaint, just wanted to flag something for awareness", "category": "general"}
+{"id": "t0248", "text": "Question about a topic that overlaps several teams responsibilities", "category": "general"}
