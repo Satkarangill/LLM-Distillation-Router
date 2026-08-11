@@ -1,0 +1,30 @@
+# Teacher provider used for OPTIONAL chain-of-thought label enrichment.
+# The gold `category` labels already come from the dataset itself, so no
+# teacher is required to build or evaluate the project. This config only
+# controls the free-tier CoT-rationale enrichment step.
+#
+# provider: offline | groq | gemini | ollama
+#   offline -> no network call; rationale is templated from the gold label.
+#              Zero cost, zero dependency, always works.
+#   groq    -> free tier (https://console.groq.com), requires GROQ_API_KEY.
+#   gemini  -> free tier (https://aistudio.google.com/app/apikey), requires GEMINI_API_KEY.
+#   ollama  -> local model server, no key, requires `ollama serve` running.
+provider: offline
+
+groq:
+  model: llama-3.1-8b-instant
+  max_requests_per_minute: 25 # stay under the free-tier RPM cap
+
+gemini:
+  model: gemini-1.5-flash
+
+ollama:
+  model: llama3.2
+  host: http://localhost:11434
+
+concurrency: 5
+checkpoint_every: 50
+system_prompt: |
+  You are a customer-support ticket classifier. Given a ticket, respond with
+  strict JSON: {"category": "<one of the allowed classes>", "reasoning": "<one sentence>"}.
+  Do not include any text outside the JSON object.

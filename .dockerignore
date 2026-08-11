@@ -1,0 +1,40 @@
+.git
+.github
+.claude
+.venv
+venv
+env
+__pycache__
+*.pyc
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+htmlcov
+
+# Node / frontend (served separately, not baked into the API image)
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Data & model artifacts (mounted or downloaded at runtime, not baked in)
+data/raw
+data/processed
+data/cache
+artifacts
+models
+adapters
+*.gguf
+*.safetensors
+*.bin
+
+# Local-only files
+.env
+.env.*
+!.env.example
+evaluation_results.json
+docs
+notebooks
+scripts
+tests
+README.md

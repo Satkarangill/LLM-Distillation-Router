@@ -1,0 +1,58 @@
+# Routing taxonomy for a general internal ticketing system: which team should
+# this ticket be delegated to? Raw dataset categories map down to this clean
+# 7-class set + an explicit abstain class. Real routing systems must be able
+# to say "I don't know" and hand off to a human instead of guessing.
+classes:
+  - key: it_support
+    label: IT & Access
+    description: Hardware, software, login, password resets, access/permission requests.
+  - key: engineering
+    label: Engineering
+    description: Bug reports, outages, feature requests that need an engineer.
+  - key: finance
+    label: Finance & Procurement
+    description: Invoices, expenses, purchase orders, budget approvals.
+  - key: hr
+    label: HR & People Ops
+    description: Onboarding, benefits, payroll, policy questions.
+  - key: facilities
+    label: Facilities & Admin
+    description: Office space, equipment, supplies, physical access.
+  - key: security
+    label: Security & Compliance
+    description: Security incidents, policy violations, compliance requests.
+  - key: general
+    label: General
+    description: Anything not covered above, or requests spanning multiple teams.
+
+# Below this confidence, delegate to a human triager instead of guessing.
+abstain:
+  key: needs_human
+  label: Needs Human Review
+  confidence_threshold: 0.45
+
+# Raw dataset category/label -> routing class key. Extend this when swapping
+# in a different source ticketing dataset (most ITSM/helpdesk datasets ship
+# a similar department/category field).
+raw_category_map:
+  HARDWARE: it_support
+  SOFTWARE: it_support
+  ACCESS: it_support
+  LOGIN: it_support
+  BUG: engineering
+  OUTAGE: engineering
+  FEATURE_REQUEST: engineering
+  INVOICE: finance
+  PURCHASE: finance
+  EXPENSE: finance
+  BUDGET: finance
+  ONBOARDING: hr
+  BENEFITS: hr
+  PAYROLL: hr
+  OFFICE: facilities
+  EQUIPMENT: facilities
+  SUPPLIES: facilities
+  SECURITY_INCIDENT: security
+  COMPLIANCE: security
+  MISCELLANEOUS: general
+  OTHER: general

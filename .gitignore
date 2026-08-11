@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Data & model artifacts (regenerated locally / trained on free GPU)
+data/raw/
+data/processed/
+data/cache/
+artifacts/
+models/
+*.gguf
+*.safetensors
+*.bin
+adapters/
+
+# Eval outputs (example copy is committed under docs/)
+evaluation_results.json
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
