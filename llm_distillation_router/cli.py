@@ -1,8 +1,8 @@
 """Command line entry point.
 
-    python -m llm_distillation_router.cli prepare-data
-    python -m llm_distillation_router.cli evaluate
-    python -m llm_distillation_router.cli route "my laptop won't connect to the vpn"
+python -m llm_distillation_router.cli prepare-data
+python -m llm_distillation_router.cli evaluate
+python -m llm_distillation_router.cli route "my laptop won't connect to the vpn"
 """
 
 from __future__ import annotations

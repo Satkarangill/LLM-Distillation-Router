@@ -85,9 +85,7 @@ def run() -> dict:
                 "ticket_id": row["id"],
                 "text": row["text"],
                 "gold_category": gold[i],
-                "predictions": {
-                    name: preds[i] for name, preds in predictions_by_pipeline.items()
-                },
+                "predictions": {name: preds[i] for name, preds in predictions_by_pipeline.items()},
             }
         )
 
@@ -128,12 +126,8 @@ def _build_roi(pipelines: dict, teacher_provider: str) -> dict:
         "teacher_accuracy": round(teacher["accuracy"], 4),
         # The distillation ladder is the honest headline: the same student
         # architecture gets better as it goes from no supervision to fine-tuned.
-        "lift_over_zero_shot_pts": round(
-            100 * (student["accuracy"] - zero_shot["accuracy"]), 1
-        ),
-        "lift_over_few_shot_pts": round(
-            100 * (student["accuracy"] - few_shot["accuracy"]), 1
-        ),
+        "lift_over_zero_shot_pts": round(100 * (student["accuracy"] - zero_shot["accuracy"]), 1),
+        "lift_over_few_shot_pts": round(100 * (student["accuracy"] - few_shot["accuracy"]), 1),
         "student_p50_latency_ms": round(student["latency_ms"]["p50"], 3),
         "cost_per_1k_student_usd": 0.0,
         "cost_per_1k_hosted_teacher_usd": teacher_cost_per_1k_tickets(),
@@ -149,8 +143,7 @@ def _build_roi(pipelines: dict, teacher_provider: str) -> dict:
             100 * student["accuracy"] / (teacher["accuracy"] or 1e-9), 1
         )
         roi["latency_speedup_x"] = round(
-            (teacher["latency_ms"]["p50"] or 1e-9)
-            / (student["latency_ms"]["p50"] or 1e-9),
+            (teacher["latency_ms"]["p50"] or 1e-9) / (student["latency_ms"]["p50"] or 1e-9),
             1,
         )
     else:

@@ -44,9 +44,7 @@ class OfflineTeacher(TeacherClient):
             return gold_category, f"Ticket content indicates this belongs to {gold_category}."
 
         tokens = set(_tokenize(text))
-        scores = {
-            key: len(tokens & set(words)) for key, words in self._keywords.items()
-        }
+        scores = {key: len(tokens & set(words)) for key, words in self._keywords.items()}
         best = max(scores, key=lambda k: scores[k])
         if scores[best] == 0:
             best = "general"

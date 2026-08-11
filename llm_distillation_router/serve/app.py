@@ -93,8 +93,7 @@ def predict_batch(req: BatchPredictRequest) -> list[PredictResponse]:
 def labels() -> dict:
     return {
         "classes": [
-            {"key": c.key, "label": c.label, "description": c.description}
-            for c in get_classes()
+            {"key": c.key, "label": c.label, "description": c.description} for c in get_classes()
         ],
         "abstain_key": get_abstain_key(),
         "confidence_threshold": get_confidence_threshold(),
@@ -106,7 +105,10 @@ def metrics() -> dict:
     if not EVAL_RESULTS_PATH.exists():
         raise HTTPException(
             status_code=404,
-            detail="No evaluation results yet. Run `python -m llm_distillation_router.cli evaluate`.",
+            detail=(
+                "No evaluation results yet. Run "
+                "`python -m llm_distillation_router.cli evaluate`."
+            ),
         )
     with EVAL_RESULTS_PATH.open("r", encoding="utf-8") as f:
         return json.load(f)

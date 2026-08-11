@@ -38,6 +38,11 @@ node_modules/
 frontend/dist/
 frontend/.vite/
 
+# Personal notes / scratch
+NOTES.md
+notes/
+scratch/
+
 # OS / editor
 .DS_Store
 Thumbs.db
