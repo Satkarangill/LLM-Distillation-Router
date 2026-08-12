@@ -35,5 +35,7 @@ jobs:
           python -m llm_distillation_router.cli prepare-data --test-size 56
           python -m llm_distillation_router.cli evaluate
 
+      # `python -m` (not the bare console script) so the repo root is on
+      # sys.path, matching how the CLI steps above are invoked.
       - name: Test
-        run: pytest
+        run: python -m pytest
